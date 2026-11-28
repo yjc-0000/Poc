@@ -1,0 +1,5 @@
+.work/
+*.o
+p
+poc_bin
+fuzzer
